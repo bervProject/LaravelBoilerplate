@@ -1329,12 +1329,12 @@
     "@nodelib/fs.scandir" "2.1.5"
     fastq "^1.6.0"
 
-"@oruga-ui/oruga-next@^0.14.6":
-  version "0.14.6"
-  resolved "https://registry.yarnpkg.com/@oruga-ui/oruga-next/-/oruga-next-0.14.6.tgz#cc1ce0c2ec216ed4e001a4079d7fb8f67db4293c"
-  integrity sha512-HS4dBIA15TFNdixPUHAOiKvyuoHeryZRPzmbDKhIH6iVspn1RnOg/rP0oJzW+Dsv3QGbriR9LJE0++zCTbfZDg==
+"@oruga-ui/oruga-next@^0.14.8":
+  version "0.14.8"
+  resolved "https://registry.yarnpkg.com/@oruga-ui/oruga-next/-/oruga-next-0.14.8.tgz#b1ab5cf680d9b7a10252aa4fc48e96cd3f0f389b"
+  integrity sha512-lRUcEcmCf6JkWPkR/1t/YEi3h2QFfKZlmF8bWJM9WUWaeZzBPsxp0XW9NHjs5yAKME7+CG0qhyY3TgDcQE4C+g==
   dependencies:
-    vue-component-type-helpers "^3.3.13"
+    vue-component-type-helpers "^3.4.4"
 
 "@oruga-ui/theme-bulma@^0.10.3":
   version "0.10.3"
@@ -6448,10 +6448,10 @@ vm-browserify@^1.0.1:
   resolved "https://registry.npmjs.org/vm-browserify/-/vm-browserify-1.1.2.tgz#78641c488b8e6ca91a75f511e7a3b32a86e5dda0"
   integrity sha512-2ham8XPWTONajOR0ohOKOHXkm3+gaBmGut3SRuu75xLd/RRaY6vqgh8NBYYk7+RW3u5AtzPQZG8F10LHkl0lAQ==
 
-vue-component-type-helpers@^3.3.13:
-  version "3.3.14"
-  resolved "https://registry.yarnpkg.com/vue-component-type-helpers/-/vue-component-type-helpers-3.3.14.tgz#2cae80380617266696a33ffd8455455486894090"
-  integrity sha512-Pq3+OnbCiPCHk0R7KSZrx+j/XXaUn2kSQ1epxq60w8CPbByLjC1EJgV51n4WY851sTXUVzsNMuitywdkdVyKjA==
+vue-component-type-helpers@^3.4.4:
+  version "3.4.5"
+  resolved "https://registry.yarnpkg.com/vue-component-type-helpers/-/vue-component-type-helpers-3.4.5.tgz#2d03384a49dd6c30170a97ea5f36c5e93ecc363b"
+  integrity sha512-Q3SRybg6VB/BWGXDKKjoDNm0N8zyzOB7R00ctW13ePfE5FXU0OQupaNucmXFuMU4aQEzW4p7gvcsvbV1yFbX7A==
 
 vue-loader@17.4.2:
   version "17.4.2"
